@@ -5,7 +5,7 @@
 1. Crear la clase C11Test.
 1. Crear la clase C12Test.
 
-Para la creación de las Clase C11.
+Para la creación de las Clases.
 
 * Debe contener los métodos que se solicitan.
 * Todos los métodos devuelven un tipo String con el nombre del propio método.

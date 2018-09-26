@@ -1,4 +1,4 @@
-## Issue #2
+## Issue Clases C21 y C22
 
 1. Crear la clase C21 (con los métodos m1() y m2()).
 1. Crear la clase C22 (con el método mA()).

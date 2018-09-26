@@ -1,4 +1,4 @@
-## Issue #1
+## Issue Clases C11 y C12
 
 1. Crear la clase C11 (con los métodos m1() y m2()).
 1. Crear la clase C12 (con el método mA()).

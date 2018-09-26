@@ -1,4 +1,4 @@
-## Issue #3
+## Issue Clases C31 y C32
 
 1. Crear la clase C31 (con los métodos m1() y m2()).
 1. Crear la clase C32 (con el método mA()).

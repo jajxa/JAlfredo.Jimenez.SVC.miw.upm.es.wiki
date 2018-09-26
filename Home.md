@@ -1,6 +1,6 @@
 # IWVG. Control de versiones
 
-proyecto Maven llamado **JAlfredo.Jimenez.SVC.miw.upm.es**, **versión 1.0.0 **
+proyecto Maven llamado **JAlfredo.Jimenez.SVC.miw.upm.es**, **versión 1.0.0**
 * El nivel de log es debug.
 * Se subirá a este repositorio remoto de Git.
 * Se Conectará con Travis-CI con lanzamiento de test de forma automática 
